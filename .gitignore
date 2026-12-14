@@ -1,0 +1,9 @@
+__pycache__/
+*.pyc
+.pytest_cache/
+.venv/
+venv/
+
+# Data files are generated or downloaded, not committed
+predictive-maintenance-rul/data/*.txt
+predictive-maintenance-rul/outputs/model.joblib

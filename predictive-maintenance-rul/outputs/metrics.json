@@ -1,0 +1,31 @@
+{
+  "dataset": "SIM",
+  "best_model": "gradient_boosting",
+  "validation": {
+    "linear_baseline": {
+      "rmse": 15.87,
+      "mae": 11.76,
+      "nasa_score": 29398.2
+    },
+    "random_forest": {
+      "rmse": 15.78,
+      "mae": 9.7,
+      "nasa_score": 43867.7
+    },
+    "gradient_boosting": {
+      "rmse": 15.77,
+      "mae": 9.59,
+      "nasa_score": 47644.0
+    }
+  },
+  "test": {
+    "rmse": 19.88,
+    "mae": 14.72,
+    "nasa_score": 1547.8
+  },
+  "status_counts": {
+    "HEALTHY": 62,
+    "SCHEDULE PM": 22,
+    "PULL NOW": 16
+  }
+}
