@@ -1,5 +1,7 @@
 # Manufacturing AI Projects
 
+[![tests](https://github.com/Nobrakep/Manufacturing-AI-Projects/actions/workflows/tests.yml/badge.svg)](https://github.com/Nobrakep/Manufacturing-AI-Projects/actions/workflows/tests.yml)
+
 **Percy Fowler IV** · Maintenance Unit Leader, automotive engine plant · B.S. Software Engineering, Lawrence Technological University · M.S. Artificial Intelligence (in progress), University of Michigan-Dearborn
 
 I run a maintenance crew on CNC machines, PLCs and robots, and I write software. These projects take problems I deal with on the plant floor and solve them with code and machine learning.

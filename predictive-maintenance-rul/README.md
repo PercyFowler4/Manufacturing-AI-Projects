@@ -1,5 +1,7 @@
 # Predictive Maintenance: Remaining Useful Life Prediction
 
+[![tests](https://github.com/Nobrakep/Manufacturing-AI-Projects/actions/workflows/tests.yml/badge.svg)](https://github.com/Nobrakep/Manufacturing-AI-Projects/actions/workflows/tests.yml)
+
 A machine learning model that reads engine sensor data and predicts how many cycles each engine has left before it fails, then sorts the fleet into a maintenance schedule: **pull now**, **schedule PM**, or **healthy**.
 
 ## Why I built this
